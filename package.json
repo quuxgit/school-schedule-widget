@@ -5,8 +5,7 @@
   "main": "src/ScheduleWidget.js",
   "scripts": {
     "lint": "eslint src/ tests/",
-    "test": "jest",
-    "prepare": "husky install"
+    "test": "jest"
   },
   "devDependencies": {
     "eslint": "^8.0.0",
