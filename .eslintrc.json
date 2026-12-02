@@ -1,0 +1,32 @@
+{
+  "env": {
+    "es2021": true,
+    "browser": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": 2021,
+    "sourceType": "script"
+  },
+  "rules": {
+    "indent": ["error", 2],
+    "linebreak-style": ["error", "unix"],
+    "quotes": ["error", "double"],
+    "semi": ["error", "always"],
+    "no-unused-vars": "warn",
+    "no-console": "off",
+    "no-empty": "off",
+    "no-constant-condition": "off"
+  },
+  "globals": {
+    "Keychain": "readonly",
+    "FileManager": "readonly",
+    "Request": "readonly",
+    "ListWidget": "readonly",
+    "Color": "readonly",
+    "Font": "readonly",
+    "Size": "readonly",
+    "Script": "readonly",
+    "config": "readonly"
+  }
+}
