@@ -258,7 +258,7 @@ async function getFact(config) {
     } catch {}
   }
 
-  const url = `https://api.apify.com/v2/acts/roman_yaremchuk~guinness-world-records-actor/run-sync-get-dataset-items`;
+  const url = "https://api.apify.com/v2/acts/roman_yaremchuk~guinness-world-records-actor/run-sync-get-dataset-items";
   const req = new Request(url);
   req.method = "POST";
   req.headers = {
