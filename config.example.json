@@ -1,0 +1,21 @@
+{
+  "apifyToken": "apify_api_YOUR_TOKEN_HERE",
+  "cacheKey": "gwr_fact_cache",
+  "factEnabled": true,
+  "language": "auto",
+  "schedule": {
+    "1": ["Subject 1", "Subject 2", "Subject 3", "Subject 4", "Subject 5", "Subject 6"],
+    "2": ["Subject 1", "Subject 2", "Subject 3", "Subject 4", "Subject 5", "Subject 6", "Subject 7"],
+    "3": ["Subject 1", "Subject 2", "Subject 3", "Subject 4", "Subject 5", "Subject 6", "Subject 7", "Subject 8"],
+    "4": ["Subject 1", "Subject 2", "Subject 3", "Subject 4", "Subject 5", "Subject 6", "Subject 7"],
+    "5": ["Subject 1", "Subject 2", "Subject 3", "Subject 4", "Subject 5", "Subject 6", "Subject 7"]
+  },
+  "bells": [
+    [480, 520], [530, 570], [580, 620], [630, 670],
+    [675, 715], [720, 760], [765, 805], [810, 850]
+  ],
+  "days": {
+    "ru": ["воскресенье", "понедельник", "вторник", "среда", "четверг", "пятница", "суббота"],
+    "en": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+  }
+}
